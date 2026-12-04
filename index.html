@@ -1,0 +1,67 @@
+Política de Privacidad de NexusFiles
+Última actualización: 4 de diciembre de 2026
+
+Titular y desarrollador: Ximo
+
+Correo electrónico de contacto: xgares3@gmail.com
+
+1. Información general y compromiso de privacidad
+NexusFiles es una aplicación de gestión, exploración y administración de archivos diseñada bajo un principio estricto de privacidad local (Privacy by Design). El desarrollador (Ximo) no recopila, almacena, transmite ni vende ningún dato personal, archivo, contraseña o historial de uso en servidores externos.
+
+Toda la información gestionada por la aplicación permanece exclusivamente en tu dispositivo Android o en los servidores de red privada (NAS/PC) que tú mismo decidas configurar.
+
+2. Datos tratados y funcionamiento local
+NexusFiles no requiere crear cuentas de usuario ni iniciar sesión en plataformas externas. Los únicos datos que la aplicación procesa localmente en tu dispositivo son:
+
+Archivos y carpetas del dispositivo: Lectura, copia, movimiento, compresión (.zip), reproducción multimedia, análisis de duplicados (mediante huella SHA-256 calculada localmente) y envío a la papelera de reciclaje interna.
+
+Bóveda Privada cifrada: Los archivos que importes a la Bóveda Privada se cifran localmente en tu dispositivo mediante el algoritmo AES-256-GCM y se protegen mediante tu PIN o autenticación biométrica del sistema (huella dactilar / reconocimiento facial). El desarrollador no tiene acceso a tu PIN, a tus claves biométricas ni al contenido de tu bóveda.
+
+Credenciales de servidores de red (NAS / PC): Si configuras conexiones remotas mediante SMB (v2/v3), SFTP o WebDAV, la dirección del servidor, puerto, usuario y contraseña se almacenan únicamente de forma cifrada en el almacén seguro del sistema (Android Keystore).
+
+Servidor Web Wi-Fi local: Cuando activas la transferencia inalámbrica con tu ordenador, la aplicación crea un servidor HTTP temporal exclusivamente dentro de tu red Wi-Fi local, protegido mediante un PIN o código QR de sesión única. Ningún dato sale a Internet.
+
+Copia de seguridad de configuración: Si utilizas la función de exportar copia de seguridad en Ajustes, la aplicación genera un archivo cifrado (NexusFiles_Config_Backup.nxb) en la carpeta local /Documents/NexusFiles_Backup/ de tu propio dispositivo para que puedas restaurar tus ajustes y accesos NAS tras reinstalar la aplicación.
+
+3. Permisos solicitados por la aplicación
+Para desempeñar sus funciones principales como gestor de archivos, NexusFiles solicita los siguientes permisos de Android:
+
+Acceso a todos los archivos (MANAGE_EXTERNAL_STORAGE / Almacenamiento): Imprescindible para listar, organizar, mover, renombrar, comprimir, cifrar y eliminar archivos y carpetas en la memoria interna y tarjetas SD del dispositivo.
+
+Red local, Internet y estado de Wi-Fi (INTERNET, ACCESS_NETWORK_STATE, ACCESS_WIFI_STATE): Utilizados exclusivamente para conectar con tus servidores NAS/PC en red local o remota (SMB, SFTP, WebDAV), detectar equipos compatibles en tu LAN y ejecutar el Servidor Web Wi-Fi integrado.
+
+Autenticación biométrica (USE_BIOMETRIC): Utilizada opcionalmente para desbloquear la Bóveda Privada mediante el sensor biométrico de Android (la aplicación nunca lee ni almacena tus datos biométricos).
+
+Instalación de paquetes (REQUEST_INSTALL_PACKAGES): Utilizado únicamente cuando decides abrir e instalar manualmente un archivo .apk almacenado en tu dispositivo.
+
+4. Servicios de terceros, publicidad y analíticas
+Sin publicidad: NexusFiles no muestra anuncios ni integra redes publicitarias.
+
+Sin rastreadores ni analíticas: La aplicación no utiliza SDKs de seguimiento, telemetría ni perfiles de comportamiento.
+
+Sin cesión de datos a terceros: No se comparten datos con empresas, anunciantes ni intermediarios.
+
+5. Seguridad de la información
+NexusFiles emplea medidas técnicas de protección directamente en el dispositivo, incluyendo cifrado simétrico AES-256-GCM, almacenamiento de claves criptográficas en Android Keystore, protección contra capturas de pantalla en la Bóveda Privada, bloqueo de archivos contra borrado accidental y confirmación en dos pasos para eliminaciones remotas vía navegador web.
+
+6. Derechos del usuario (RGPD) y control total
+Dado que todos tus archivos, configuraciones y copias de seguridad residen exclusivamente bajo tu control físico en tu dispositivo:
+
+Puedes modificar, exportar o eliminar tus configuraciones y conexiones de red en cualquier momento desde el menú Ajustes de la aplicación.
+
+Puedes eliminar la copia de seguridad persistente borrando la carpeta /Documents/NexusFiles_Backup/ desde cualquier explorador de archivos.
+
+Al desinstalar NexusFiles, se eliminan automáticamente todos los datos internos privados de la aplicación y las claves almacenadas en Android Keystore.
+
+7. Privacidad de menores
+NexusFiles es una herramienta de utilidad general que no recopila información personal de ningún usuario, incluidos menores de 13 o 16 años.
+
+8. Cambios en esta Política de Privacidad
+Esta Política de Privacidad puede actualizarse ocasionalmente para reflejar mejoras técnicas o nuevas funcionalidades de la aplicación. Cualquier modificación se publicará en esta misma página con su fecha de actualización correspondiente.
+
+9. Contacto
+Si tienes cualquier duda, consulta o sugerencia sobre esta Política de Privacidad o sobre el funcionamiento de NexusFiles, puedes contactar directamente con el desarrollador en:
+
+Responsable: Ximo
+
+Correo electrónico: xgares3@gmail.com
